@@ -1,0 +1,14 @@
+{
+  "_comment": "Open paper trades live in trader-ae/portfolio.json; alerts-state.json is managed by alerts.py. Example open trade shape:",
+  "open": [
+    {
+      "date": "2026-12-14",
+      "symbol": "DFM:EMAAR",
+      "shares": 300,
+      "entry": 14.5,
+      "stop": 14.2,
+      "target": 15.1,
+      "paper": true
+    }
+  ]
+}

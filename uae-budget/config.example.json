@@ -1,0 +1,39 @@
+{
+  "_comment": "EXAMPLE defaults only - copy to trader-ae/config.json and set your own numbers.",
+  "budget_aed": 20000,
+  "cash_buffer_pct": 10,
+  "max_position_pct": 75,
+  "max_order_aed": 15000,
+  "min_order_aed": 500,
+  "max_loss_per_trade_aed": 200,
+  "max_daily_loss_aed": 600,
+  "max_trades_per_day": 3,
+  "max_orders_per_day": 10,
+  "min_reward_risk": 1.0,
+  "require_stop": true,
+  "no_entries_before": "10:15",
+  "no_entries_after": "14:30",
+  "flat_by": "14:40",
+  "paper": true,
+  "blocked": [],
+  "allow_short": false,
+  "allow_margin": false,
+  "allow_options": false,
+  "limit_up_pct": 15.0,
+  "limit_down_pct": 5.0,
+  "charges": {
+    "DFM": {
+      "pct": 0.275,
+      "fixed_aed": 10.0,
+      "vat_exempt_pct": 0.05
+    },
+    "ADX": {
+      "pct": 0.15,
+      "fixed_aed": 0.0,
+      "vat_exempt_pct": 0.025
+    },
+    "vat_pct": 5.0
+  },
+  "min_price_aed": 0.5,
+  "min_turnover_aed": 1000000
+}

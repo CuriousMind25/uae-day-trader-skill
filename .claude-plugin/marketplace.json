@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "uae-day-trader-skill",
+  "description": "The Day Trader skill pack, ported to DFM and ADX",
+  "owner": {
+    "name": "CuriousMind25"
+  },
+  "plugins": [
+    {
+      "name": "uae-day-trader-skill",
+      "description": "11 Claude skills for day trading UAE stocks on DFM and ADX: scan the most active charts, track disclosures, time every entry and exit in GST, size in dirhams after UAE charges, and replay every outcome before you risk a dirham. Paper trading by default, no broker connection.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

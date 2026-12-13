@@ -1,0 +1,22 @@
+{
+  "name": "uae-day-trader-skill",
+  "description": "11 Claude skills for day trading UAE stocks on DFM and ADX: scan the most active charts, track disclosures, time every entry and exit in GST, size in dirhams after UAE charges, and replay every outcome before you risk a dirham. Paper trading by default, no broker connection.",
+  "version": "0.1.0",
+  "author": {
+    "name": "CuriousMind25"
+  },
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "claude-skills",
+    "day-trading",
+    "dfm",
+    "adx",
+    "uae-stock-market",
+    "dubai",
+    "abu-dhabi",
+    "opening-range-breakout",
+    "paper-trading"
+  ],
+  "skills": "./"
+}

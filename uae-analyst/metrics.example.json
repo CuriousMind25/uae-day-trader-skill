@@ -1,0 +1,8 @@
+{
+  "_comment": "Shape of trader-ae/metrics.json snapshots written by results.py",
+  "DFM:EMAAR": {
+    "close": 14.48,
+    "price_earnings_ttm": 6.59,
+    "net_income_ttm": 19433847000
+  }
+}
