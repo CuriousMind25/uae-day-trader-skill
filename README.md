@@ -1,6 +1,6 @@
 # UAE Day Trader Skill Pack (DFM + ADX)
 
-Eleven paper-first day-trading skills for UAE stocks, for Claude-style
+Thirteen paper-first trading skills (v0.2.0) for UAE stocks, for Claude-style
 skill runners and plain terminal use. Scan the most active DFM and ADX
 charts, check the news and disclosures, time the entry, plan the exit,
 replay the odds, size in dirhams after real UAE charges, pass a risk
@@ -22,7 +22,7 @@ markets. Yahoo Finance does not cover DFM/ADX symbols, which is why this
 pack exists at all — and why its data layer looks different (see
 [Data](#data-read-this)).
 
-## The 11 skills
+## The 13 skills
 
 | Skill | What it does |
 |---|---|
@@ -37,6 +37,8 @@ pack exists at all — and why its data layer looks different (see
 | `uae-alerts` | Stop/target/flat-by/bell/near-limit alerts for open paper trades (poll on a schedule) |
 | `uae-analyst` | TTM fundamentals snapshot (revenue, net income, EPS, P/E, yield) saved for diffing |
 | `uae-disclosures` | Disclosure-type headline watcher (results, dividends, board, capital actions) — verify on DFM efsah / ADX |
+| `uae-swing` | Swing mode (hold days to weeks): daily setups, fundamental+technical confluence scorecard with vetoes and NO-TRADE verdicts, entry zone, stop, take-profit ladder (partial 1R/2R, trailing remainder), hold timeframe, time stop, sizing incl. charges, add/hold/sell-down/exit reviews, daily replay net of charges |
+| `uae-value` | Long-term value hold (months to years): quality+valuation+timing scorecard with vetoes, value screen vs the scanned universe, staged tranches, portfolio weight caps, take-profit bands from P/E scenarios with trim rules and quarterly/annual reviews, thesis-break vs price stops, add/hold/sell-down/exit portfolio reviews |
 
 Workflow:
 
@@ -45,6 +47,13 @@ uae-scanner -> uae-news -> uae-entry -> uae-exit -> uae-timemachine
             -> uae-budget -> uae-risk -> uae-broker (ticket)
 uae-alerts runs while a paper trade is open.
 uae-analyst and uae-disclosures are research.
+uae-swing (days to weeks) and uae-value (months to years) are the
+multi-day modes: both require fundamental and technical agreement
+before a plan is produced, print a scorecard with actual numbers,
+veto weak names with a clear NO-TRADE, and end every review with
+add, hold, sell-down or exit. No strategy is bulletproof and this
+pack never claims to be; confluence and vetoes only refuse weak
+trades. Ground rules: docs/STRATEGY-GROUND-RULES.md.
 ```
 
 ## Install
@@ -69,7 +78,8 @@ python3 uae-scanner/scan.py daily --symbols DFM:EMAAR,ADX:FAB --no-write
 
 Run tools from the folder that should hold state; they read/write
 `trader-ae/` there (`config.json`, `watchlist.json`, `plan.json`,
-`orders.json`, `prices.json`, `portfolio.json`, plus a response cache).
+`orders.json`, `prices.json`, `portfolio.json`, `swing.json`,
+`value-portfolio.json`, plus a response cache).
 
 First, set your own limits — the shipped defaults are **examples only**
 (AED 20,000 budget, AED 200 max loss per trade):

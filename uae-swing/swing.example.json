@@ -1,0 +1,18 @@
+{
+  "_comment": "Shape of trader-ae/swing.json written by swing.py plan; example values only",
+  "plans": [
+    {
+      "symbol": "DFM:EMAAR",
+      "mode": "swing",
+      "paper": true,
+      "entry_zone": [14.28, 14.68],
+      "stop": 13.72,
+      "take_profit_ladder": [
+        {"label": "take-profit 1", "r_multiple": 1.0, "price": 15.24, "sell_fraction": 0.34},
+        {"label": "take-profit 2", "r_multiple": 2.0, "price": 16.0, "sell_fraction": 0.33}
+      ],
+      "expected_hold_sessions": 8,
+      "time_stop_sessions": 10
+    }
+  ]
+}

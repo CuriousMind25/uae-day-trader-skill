@@ -1,0 +1,14 @@
+{
+  "_comment": "Shape of trader-ae/value-portfolio.json written by value.py add; example values only",
+  "cash_aed": 20000,
+  "holdings": [
+    {
+      "symbol": "DFM:EMAAR",
+      "tranches": [
+        {"date": "2026-12-14", "shares": 200, "price": 14.48, "charges_aed": 18.28}
+      ],
+      "price_stop": 11.58,
+      "next_review": "2027-03-14"
+    }
+  ]
+}

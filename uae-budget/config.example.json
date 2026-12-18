@@ -35,5 +35,54 @@
     "vat_pct": 5.0
   },
   "min_price_aed": 0.5,
-  "min_turnover_aed": 1000000
+  "min_turnover_aed": 1000000,
+  "swing": {
+    "_comment": "EXAMPLE swing settings only - set your own max loss",
+    "max_loss_aed": 400,
+    "atr_stop_mult": 2.0,
+    "tp1_r": 1.0,
+    "tp1_fraction": 0.34,
+    "tp2_r": 2.0,
+    "tp2_fraction": 0.33,
+    "trail_atr_mult": 2.0,
+    "time_stop_sessions": 10,
+    "max_hold_sessions": 30,
+    "benchmark": "DFM:DFMGI",
+    "min_technical_pct": 60,
+    "min_fundamental_pct": 50,
+    "min_combined_pct": 60,
+    "max_pe": 25,
+    "min_market_cap_aed": 1000000000,
+    "min_turnover_aed": 1000000
+  },
+  "value": {
+    "_comment": "EXAMPLE value settings only - state your own portfolio size and weights",
+    "portfolio_aed": 100000,
+    "target_weight_pct": 8,
+    "max_weight_pct": 12,
+    "max_sector_pct": 35,
+    "tranches": [
+      0.4,
+      0.3,
+      0.3
+    ],
+    "tranche_dips_pct": [
+      0,
+      7,
+      14
+    ],
+    "trim_gain_pct": 40,
+    "price_stop_pct": 20,
+    "review_days": 90,
+    "thesis_review_days": 365,
+    "screen_max_pe": 15,
+    "screen_min_yield_pct": 2.0,
+    "screen_min_turnover_aed": 1000000,
+    "min_quality_pct": 50,
+    "min_valuation_pct": 40,
+    "min_timing_pct": 40,
+    "min_combined_pct": 55,
+    "yield_trap_pct": 12,
+    "min_market_cap_aed": 500000000
+  }
 }

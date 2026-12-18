@@ -98,7 +98,8 @@ class ScannerLiquidity(unittest.TestCase):
 class RepoShape(unittest.TestCase):
     SKILLS = ["uae-scanner", "uae-news", "uae-entry", "uae-exit",
               "uae-timemachine", "uae-budget", "uae-risk", "uae-broker",
-              "uae-alerts", "uae-analyst", "uae-disclosures"]
+              "uae-alerts", "uae-analyst", "uae-disclosures",
+              "uae-swing", "uae-value"]
 
     def test_every_skill_complete(self):
         for skill in self.SKILLS:
