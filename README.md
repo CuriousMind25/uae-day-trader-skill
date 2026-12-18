@@ -1,4 +1,4 @@
-# UAE Day Trader Skill Pack (DFM + ADX)
+# UAE Trader Skill Pack — Day, Swing and Value (DFM + ADX)
 
 Thirteen paper-first trading skills (v0.2.0) for UAE stocks, for Claude-style
 skill runners and plain terminal use. Scan the most active DFM and ADX
